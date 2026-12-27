@@ -72,6 +72,12 @@ commands and status views, and can install a release of the server. It runs
 `zig-analyzer.server.path` first, then the release installed by **zig-analyzer: Install Server**,
 then `zig-analyzer` in `PATH`.
 
+The extension also provides **zig-analyzer: Run**, **zig-analyzer: Debug**, the corresponding code
+lenses, and a Testing view; see
+[Running, debugging, and tests](../editors/vscode/README.md#running-debugging-and-tests).
+These commands are implemented by the extension itself, separately from the server's runnable
+code lenses.
+
 The Zig extension (`ziglang.vscode-zig`) is not required. If both extensions are enabled, each
 starts its own server (ZLS and zig-analyzer) and both format Zig files; disable the Zig extension
 unless you need it.
